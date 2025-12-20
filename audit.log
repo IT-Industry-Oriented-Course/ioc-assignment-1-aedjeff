@@ -1,0 +1,359 @@
+2025-12-20 05:24:25 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:24:25 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 05:24:25 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:24:25 - healthcare_agent - INFO - Initialized LLM: mistralai/Mistral-7B-Instruct-v0.2
+2025-12-20 05:25:01 - healthcare_agent - INFO - USER REQUEST: Find patient named Sarah Johnson
+2025-12-20 05:25:01 - healthcare_agent - ERROR - ERROR: Error: You must provide an api_key to work with featherless-ai API or log in with `hf auth login`.
+2025-12-20 05:26:02 - healthcare_agent - INFO - USER REQUEST: Hello
+2025-12-20 05:26:02 - healthcare_agent - ERROR - ERROR: Error: You must provide an api_key to work with featherless-ai API or log in with `hf auth login`.
+2025-12-20 05:27:45 - healthcare_agent - INFO - USER REQUEST: Hello
+2025-12-20 05:27:45 - healthcare_agent - ERROR - ERROR: Error: You must provide an api_key to work with featherless-ai API or log in with `hf auth login`.
+2025-12-20 05:27:48 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:27:48 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 05:27:48 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:27:53 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:27:53 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 05:27:53 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:27:53 - healthcare_agent - INFO - Initialized LLM: mistralai/Mistral-7B-Instruct-v0.2
+2025-12-20 05:28:09 - healthcare_agent - INFO - USER REQUEST: Find patient named Sarah Johnson
+2025-12-20 05:28:09 - healthcare_agent - ERROR - ERROR: Error: Model mistralai/Mistral-7B-Instruct-v0.2 is not supported for task text-generation and provider featherless-ai. Supported task: conversational.
+2025-12-20 05:30:37 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:30:37 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 05:30:37 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:30:41 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:30:41 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 05:30:41 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:30:41 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.3-70B-Instruct
+2025-12-20 05:30:50 - healthcare_agent - INFO - USER REQUEST: Find patient named Sarah Johnson
+2025-12-20 05:30:51 - healthcare_agent - ERROR - ERROR: Error: Task 'text-generation' not supported for provider 'groq'. Available tasks: ['conversational']
+2025-12-20 05:32:48 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:32:48 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 05:32:48 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:32:53 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:32:53 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 05:32:53 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:32:53 - healthcare_agent - INFO - Initialized LLM: google/gemma-2-2b-it
+2025-12-20 05:33:04 - healthcare_agent - INFO - USER REQUEST: Find patient named Sarah Johnson
+2025-12-20 05:33:04 - healthcare_agent - ERROR - ERROR: Error: Model google/gemma-2-2b-it is not supported for task text-generation and provider nebius. Supported task: conversational.
+2025-12-20 05:37:22 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:37:22 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 05:37:22 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:37:28 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:37:28 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 05:37:28 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:37:28 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 05:37:31 - healthcare_agent - INFO - USER REQUEST: hello
+2025-12-20 05:37:31 - healthcare_agent - ERROR - ERROR: Error: Model meta-llama/Llama-3.1-8B-Instruct is not supported for task text-generation and provider novita. Supported task: conversational.
+2025-12-20 05:46:25 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:46:25 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 05:46:25 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:46:29 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:46:29 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 05:46:29 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:46:29 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 05:46:43 - healthcare_agent - INFO - USER REQUEST: Hello
+2025-12-20 05:46:43 - healthcare_agent - ERROR - ERROR: Error: Chain.invoke() missing 1 required positional argument: 'input'
+2025-12-20 05:53:02 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:53:02 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 05:53:02 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:53:09 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:53:09 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 05:53:09 - healthcare_agent - INFO - ================================================================================
+2025-12-20 05:53:09 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 05:53:15 - healthcare_agent - INFO - USER REQUEST: Hello
+2025-12-20 05:53:15 - healthcare_agent - ERROR - ERROR: Error: Model meta-llama/Llama-3.1-8B-Instruct is not supported for task text-generation and provider novita. Supported task: conversational.
+2025-12-20 06:04:52 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:04:52 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 06:04:52 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:04:59 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:04:59 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 06:04:59 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:04:59 - healthcare_agent - INFO - Initialized LLM: openai/gpt-oss-20b
+2025-12-20 06:05:03 - healthcare_agent - INFO - USER REQUEST: Hello
+2025-12-20 06:05:03 - healthcare_agent - ERROR - ERROR: Error: Task 'text-generation' not supported for provider 'groq'. Available tasks: ['conversational']
+2025-12-20 06:07:45 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:07:45 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 06:07:45 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:07:49 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:07:49 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 06:07:49 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:07:49 - healthcare_agent - INFO - Initialized LLM: deepseek-ai/DeepSeek-V3.2
+2025-12-20 06:07:53 - healthcare_agent - INFO - USER REQUEST: Hello
+2025-12-20 06:07:53 - healthcare_agent - ERROR - ERROR: Error: Model deepseek-ai/DeepSeek-V3.2 is not supported for task text-generation and provider novita. Supported task: conversational.
+2025-12-20 06:10:23 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:10:23 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 06:10:23 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:10:27 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:10:27 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 06:10:27 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:10:28 - healthcare_agent - INFO - Initialized LLM: google/flan-t5-xl
+2025-12-20 06:10:34 - healthcare_agent - INFO - USER REQUEST: Hello
+2025-12-20 06:10:34 - healthcare_agent - ERROR - ERROR: Error: 
+2025-12-20 06:11:01 - healthcare_agent - INFO - USER REQUEST: Provide all info
+2025-12-20 06:11:01 - healthcare_agent - ERROR - ERROR: Error: 
+2025-12-20 06:11:23 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:11:23 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 06:11:23 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:11:27 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:11:27 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 06:11:27 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:11:27 - healthcare_agent - INFO - Initialized LLM: google/flan-t5-xl
+2025-12-20 06:11:30 - healthcare_agent - INFO - USER REQUEST: Hello
+2025-12-20 06:11:30 - healthcare_agent - ERROR - ERROR: Error: 
+2025-12-20 06:12:48 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:12:48 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 06:12:48 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:20:03 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:20:03 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 06:20:03 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:20:03 - healthcare_agent - INFO - Initialized LLM: google/flan-t5-xl
+2025-12-20 06:20:03 - healthcare_agent - ERROR - ERROR: Initialization failed: 'HealthcareAgent' object has no attribute 'prompt_template'
+2025-12-20 06:20:03 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:20:03 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 06:20:03 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:28:24 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:28:24 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 06:28:24 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:28:24 - healthcare_agent - INFO - Initialized LLM: google/flan-t5-xl
+2025-12-20 06:28:28 - healthcare_agent - INFO - USER REQUEST: Hello
+2025-12-20 06:28:29 - healthcare_agent - ERROR - ERROR: Error: 
+2025-12-20 06:28:52 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:28:52 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 06:28:52 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:28:57 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:28:57 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 06:28:57 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:28:57 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 06:29:03 - healthcare_agent - INFO - USER REQUEST: Hello
+2025-12-20 06:29:05 - healthcare_agent - ERROR - ERROR: Could not parse LLM response: {
+    "function": "none",
+    "parameters": {},
+    "reasoning": "request is unclear, need more information"
+}
+2025-12-20 06:30:35 - healthcare_agent - INFO - USER REQUEST: What medication is Sofia under
+2025-12-20 06:30:36 - healthcare_agent - ERROR - ERROR: Could not parse LLM response: {
+    "function": "get_patient_info",
+    "parameters": {"patient_id": "unknown"},
+    "reasoning": "We need to find Sofia's patient ID first. If we know her ID, we can retrieve her medication information."
+}
+2025-12-20 06:31:09 - healthcare_agent - INFO - USER REQUEST: Get Sofia's lab results
+2025-12-20 06:31:11 - healthcare_agent - ERROR - ERROR: Could not parse LLM response: {
+    "function": "get_patient_info",
+    "parameters": {"patient_id": "search_patient", "name": "Sofia"},
+    "reasoning": "First, we need to find Sofia's patient ID using search_patient, then we can use get_patient_info to retrieve her detailed information, which includes lab results"
+}
+2025-12-20 06:32:17 - healthcare_agent - INFO - USER REQUEST: Find patient named Sarah Johnson
+2025-12-20 06:32:18 - healthcare_agent - ERROR - ERROR: Could not parse LLM response: {
+    "function": "search_patient",
+    "parameters": {"name": "Sarah Johnson"},
+    "reasoning": "search for patient records by name"
+}
+2025-12-20 06:35:23 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:35:23 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 06:35:23 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:35:27 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:35:27 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 06:35:27 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:35:27 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 06:36:04 - healthcare_agent - INFO - USER REQUEST: Find patient Sarah Johnson
+2025-12-20 06:36:05 - healthcare_agent - ERROR - ERROR: Could not parse LLM response: {
+    "function": "search_patient",
+    "parameters": {"name": "Sarah Johnson"},
+    "reasoning": "search for patient records by name"
+}
+2025-12-20 06:37:11 - healthcare_agent - INFO - USER REQUEST: Show me lab results for patient 12345678
+2025-12-20 06:37:12 - healthcare_agent - ERROR - ERROR: Could not parse LLM response: {
+    "function": "get_lab_results",
+    "parameters": {"patient_id": "12345678"},
+    "reasoning": "patient ID is known, retrieve lab results directly"
+}
+2025-12-20 06:41:42 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:41:42 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 06:41:42 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:41:46 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:41:46 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 06:41:46 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:41:46 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 06:42:01 - healthcare_agent - INFO - USER REQUEST: Get Sarah Johnson's Record
+2025-12-20 06:42:03 - healthcare_agent - ERROR - ERROR: Could not parse LLM response: {
+    "function": "search_patient",
+    "parameters": {"name": "Sarah Johnson"},
+    "reasoning": "We need to search for patient records by name to find Sarah Johnson's ID"
+}
+2025-12-20 06:48:50 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:48:50 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 06:48:50 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:48:55 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:48:55 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 06:48:55 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:48:55 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 06:49:06 - healthcare_agent - INFO - USER REQUEST: Get Sarah Johnson's records
+2025-12-20 06:49:08 - healthcare_agent - ERROR - ERROR: Error: name 'json_match' is not defined
+2025-12-20 06:49:23 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:49:23 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 06:49:23 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:49:27 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:49:27 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 06:49:27 - healthcare_agent - INFO - ================================================================================
+2025-12-20 06:49:27 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 06:49:40 - healthcare_agent - INFO - USER REQUEST: Get Sarah Johnson's record
+2025-12-20 06:49:41 - healthcare_agent - INFO - FUNCTION CALL: {"timestamp": "2025-12-20T06:49:41.701963", "event": "function_call", "function": "search_patient", "parameters": {"name": "Sarah Johnson"}, "status": "initiated"}
+2025-12-20 06:49:41 - healthcare_agent - INFO - FUNCTION RESULT: {"timestamp": "2025-12-20T06:49:41.988047", "event": "function_result", "function": "search_patient", "status": "success", "result_summary": "Returned 1 items"}
+2025-12-20 06:49:41 - healthcare_agent - INFO - AGENT RESPONSE: Found patients:
+  • Sarah Johnson (ID: 20831880, DOB: 1988-11-08)
+...
+2025-12-20 07:16:25 - healthcare_agent - INFO - ================================================================================
+2025-12-20 07:16:25 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 07:16:25 - healthcare_agent - INFO - ================================================================================
+2025-12-20 07:16:31 - healthcare_agent - INFO - ================================================================================
+2025-12-20 07:16:31 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 07:16:31 - healthcare_agent - INFO - ================================================================================
+2025-12-20 07:16:31 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 07:16:44 - healthcare_agent - INFO - USER REQUEST: Show me lab results for patient 12345678
+2025-12-20 07:16:46 - healthcare_agent - INFO - FUNCTION CALL: {"timestamp": "2025-12-20T07:16:46.446849", "event": "function_call", "function": "get_lab_results", "parameters": {"patient_id": "12345678"}, "status": "initiated"}
+2025-12-20 07:16:46 - healthcare_agent - INFO - FUNCTION RESULT: {"timestamp": "2025-12-20T07:16:46.636323", "event": "function_result", "function": "get_lab_results", "status": "success", "result_summary": "Returned 14 items"}
+2025-12-20 07:16:46 - healthcare_agent - INFO - AGENT RESPONSE: Laboratory Results:
+━━━━━━━━━━━━━━━━━━━━
+
+CBC (2025-11-30T07:16:46.636101):
+  • WBC: 5.0 K/uL (Normal: 4.5-11.0)
+  • RBC: 4.6 M/uL (Normal: 4.5-5.5)
+  • Hemoglobin: 14.4 g/dL (Normal: 13.5-17.5)
+  • H...
+2025-12-20 07:17:28 - healthcare_agent - INFO - USER REQUEST: I have high temperature, How to treat it?
+2025-12-20 07:26:48 - healthcare_agent - INFO - ================================================================================
+2025-12-20 07:26:48 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 07:26:48 - healthcare_agent - INFO - ================================================================================
+2025-12-20 07:26:53 - healthcare_agent - INFO - ================================================================================
+2025-12-20 07:26:53 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 07:26:53 - healthcare_agent - INFO - ================================================================================
+2025-12-20 07:26:53 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 07:27:13 - healthcare_agent - INFO - USER REQUEST: I am concerned of my hairfall, what should i do?
+2025-12-20 07:27:49 - healthcare_agent - INFO - USER REQUEST: I have fever, help me please
+2025-12-20 07:29:07 - healthcare_agent - INFO - USER REQUEST: Get Shannon's medical records
+2025-12-20 07:29:11 - healthcare_agent - INFO - FUNCTION CALL: {"timestamp": "2025-12-20T07:29:11.944077", "event": "function_call", "function": "search_patient", "parameters": {"name": "Shannon", "date_of_birth": "null"}, "status": "initiated"}
+2025-12-20 07:29:11 - healthcare_agent - ERROR - ERROR: MockAPI.search_patient() got an unexpected keyword argument 'date_of_birth'
+2025-12-20 07:32:28 - healthcare_agent - INFO - USER REQUEST: Try again
+2025-12-20 07:32:47 - healthcare_agent - INFO - USER REQUEST: Get Shannon's medical records
+2025-12-20 07:32:51 - healthcare_agent - INFO - FUNCTION CALL: {"timestamp": "2025-12-20T07:32:51.389659", "event": "function_call", "function": "search_patient", "parameters": {"name": "Shannon", "date_of_birth": "null"}, "status": "initiated"}
+2025-12-20 07:32:51 - healthcare_agent - ERROR - ERROR: MockAPI.search_patient() got an unexpected keyword argument 'date_of_birth'
+2025-12-20 07:33:23 - healthcare_agent - INFO - USER REQUEST: Get info of patient with id 4000
+2025-12-20 07:33:52 - healthcare_agent - INFO - USER REQUEST: Get the patient info with id 45678932
+2025-12-20 07:33:56 - healthcare_agent - INFO - FUNCTION CALL: {"timestamp": "2025-12-20T07:33:56.309085", "event": "function_call", "function": "get_patient_info", "parameters": {"patient_id": "45678932"}, "status": "initiated"}
+2025-12-20 07:33:56 - healthcare_agent - INFO - FUNCTION RESULT: {"timestamp": "2025-12-20T07:33:56.477607", "event": "function_result", "function": "get_patient_info", "status": "success", "result_summary": "Returned 5 fields"}
+2025-12-20 07:33:56 - healthcare_agent - INFO - AGENT RESPONSE: Patient Information:
+━━━━━━━━━━━━━━━━━━━━
+Name: Cheryl Peterson
+MRN: 45678932
+Date of Birth: 1941-07-26
+
+Allergies: None
+Current Medications: None...
+2025-12-20 09:23:08 - healthcare_agent - INFO - ================================================================================
+2025-12-20 09:23:08 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 09:23:08 - healthcare_agent - INFO - ================================================================================
+2025-12-20 09:23:13 - healthcare_agent - INFO - ================================================================================
+2025-12-20 09:23:13 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 09:23:13 - healthcare_agent - INFO - ================================================================================
+2025-12-20 09:23:13 - healthcare_agent - WARNING - ⚠ FHIR server connection failed: HTTPConnectionPool(host='hapi.fhir.org', port=80): Max retries exceeded with url: /baseR4/metadata (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x1604deb50>: Failed to resolve 'hapi.fhir.org' ([Errno 8] nodename nor servname provided, or not known)")). Falling back to mock mode.
+2025-12-20 09:23:13 - healthcare_agent - WARNING - ⚠ Failed to initialize FHIR client: HTTPConnectionPool(host='hapi.fhir.org', port=80): Max retries exceeded with url: /baseR4/metadata (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x1604deb50>: Failed to resolve 'hapi.fhir.org' ([Errno 8] nodename nor servname provided, or not known)")). Falling back to MockAPI.
+2025-12-20 09:23:13 - healthcare_agent - INFO - ✓ Using MockAPI (fallback)
+2025-12-20 09:23:13 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 09:40:20 - healthcare_agent - INFO - USER REQUEST: hELLO
+2025-12-20 09:40:46 - healthcare_agent - ERROR - ERROR: LLM call failed (attempt 1): (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/meta-llama/Llama-3.1-8B-Instruct?expand=inferenceProviderMapping (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x160792fd0>: Failed to resolve \'huggingface.co\' ([Errno 8] nodename nor servname provided, or not known)"))'), '(Request ID: 02f838a3-e226-4d1f-91fc-c8f0023ebd04)')
+2025-12-20 09:40:47 - healthcare_agent - ERROR - ERROR: LLM call failed (attempt 2): (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/meta-llama/Llama-3.1-8B-Instruct?expand=inferenceProviderMapping (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x160778850>: Failed to resolve \'huggingface.co\' ([Errno 8] nodename nor servname provided, or not known)"))'), '(Request ID: 5ddac7f0-61f9-4793-8cab-5bf28ff22aa9)')
+2025-12-20 09:40:48 - healthcare_agent - ERROR - ERROR: LLM call failed (attempt 3): (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/meta-llama/Llama-3.1-8B-Instruct?expand=inferenceProviderMapping (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x160793610>: Failed to resolve \'huggingface.co\' ([Errno 8] nodename nor servname provided, or not known)"))'), '(Request ID: 8d8254b9-5e7b-485e-8213-720a08254a61)')
+2025-12-20 09:40:48 - healthcare_agent - ERROR - ERROR: (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/meta-llama/Llama-3.1-8B-Instruct?expand=inferenceProviderMapping (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x160793610>: Failed to resolve \'huggingface.co\' ([Errno 8] nodename nor servname provided, or not known)"))'), '(Request ID: 8d8254b9-5e7b-485e-8213-720a08254a61)')
+2025-12-20 09:48:25 - healthcare_agent - INFO - ================================================================================
+2025-12-20 09:48:25 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 09:48:25 - healthcare_agent - INFO - ================================================================================
+2025-12-20 09:48:29 - healthcare_agent - INFO - ================================================================================
+2025-12-20 09:48:29 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 09:48:29 - healthcare_agent - INFO - ================================================================================
+2025-12-20 09:49:03 - healthcare_agent - WARNING - ⚠ FHIR server connection failed: HTTPConnectionPool(host='hapi.fhir.org', port=80): Read timed out.. Falling back to mock mode.
+2025-12-20 09:49:03 - healthcare_agent - WARNING - ⚠ Failed to initialize FHIR client: HTTPConnectionPool(host='hapi.fhir.org', port=80): Read timed out.. Falling back to MockAPI.
+2025-12-20 09:49:03 - healthcare_agent - INFO - ✓ Using MockAPI (fallback)
+2025-12-20 09:49:03 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 09:49:45 - healthcare_agent - INFO - ================================================================================
+2025-12-20 09:49:45 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 09:49:45 - healthcare_agent - INFO - ================================================================================
+2025-12-20 11:26:30 - healthcare_agent - INFO - ================================================================================
+2025-12-20 11:26:30 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 11:26:30 - healthcare_agent - INFO - ================================================================================
+2025-12-20 11:26:50 - healthcare_agent - WARNING - ⚠ FHIR server connection failed: HTTPConnectionPool(host='hapi.fhir.org', port=80): Read timed out.. Falling back to mock mode.
+2025-12-20 11:26:50 - healthcare_agent - WARNING - ⚠ Failed to initialize FHIR client: HTTPConnectionPool(host='hapi.fhir.org', port=80): Read timed out.. Falling back to MockAPI.
+2025-12-20 11:26:50 - healthcare_agent - INFO - ✓ Using MockAPI (fallback)
+2025-12-20 11:26:50 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 11:26:59 - healthcare_agent - INFO - ================================================================================
+2025-12-20 11:26:59 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 11:26:59 - healthcare_agent - INFO - ================================================================================
+2025-12-20 13:31:19 - healthcare_agent - INFO - ================================================================================
+2025-12-20 13:31:19 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 13:31:19 - healthcare_agent - INFO - ================================================================================
+2025-12-20 13:31:22 - healthcare_agent - INFO - ✓ Connected to FHIR server: http://hapi.fhir.org/baseR4
+2025-12-20 13:31:22 - healthcare_agent - INFO - ✓ Using EXTERNAL FHIR API client
+2025-12-20 13:31:22 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 13:35:37 - healthcare_agent - INFO - USER REQUEST: what are all the features available
+2025-12-20 13:37:02 - healthcare_agent - INFO - USER REQUEST: Get the medical record of patient 1
+2025-12-20 13:37:07 - healthcare_agent - INFO - FUNCTION CALL: {"timestamp": "2025-12-20T13:37:07.623256", "event": "function_call", "function": "get_patient_info", "parameters": {"patient_id": "00000001"}, "status": "initiated"}
+2025-12-20 13:37:10 - healthcare_agent - INFO - FUNCTION RESULT: {"timestamp": "2025-12-20T13:37:10.401743", "event": "function_result", "function": "get_patient_info", "status": "success", "result_summary": "Returned 6 fields"}
+2025-12-20 13:37:10 - healthcare_agent - INFO - AGENT RESPONSE: Patient Information:
+─────────────────────
+Name: 林OO
+MRN: 00000001
+Date of Birth: 1993-03-15
+
+Allergies: No known allergies
+Current Medications: None...
+2025-12-20 13:39:44 - healthcare_agent - INFO - USER REQUEST: All patients with cancer
+2025-12-20 22:23:40 - healthcare_agent - INFO - ================================================================================
+2025-12-20 22:23:40 - healthcare_agent - INFO - SESSION STARTED
+2025-12-20 22:23:40 - healthcare_agent - INFO - ================================================================================
+2025-12-20 22:23:42 - healthcare_agent - INFO - ✓ Connected to FHIR server: http://hapi.fhir.org/baseR4
+2025-12-20 22:23:42 - healthcare_agent - INFO - ✓ Using EXTERNAL FHIR API client
+2025-12-20 22:23:42 - healthcare_agent - INFO - Initialized LLM: meta-llama/Llama-3.1-8B-Instruct
+2025-12-20 22:26:39 - healthcare_agent - INFO - USER REQUEST: Schedule a cardiology follow up for patient Ravi Kumar next week and check insurance eligibility
+2025-12-20 22:26:46 - healthcare_agent - INFO - FUNCTION CALL: {"timestamp": "2025-12-20T22:26:46.211503", "event": "function_call", "function": "search_patient", "parameters": {"name": "Ravi Kumar"}, "status": "initiated"}
+2025-12-20 22:26:47 - healthcare_agent - INFO - FHIR API: Found 3 patients for name='Ravi Kumar'
+2025-12-20 22:26:47 - healthcare_agent - INFO - FUNCTION RESULT: {"timestamp": "2025-12-20T22:26:47.039461", "event": "function_result", "function": "search_patient", "status": "success", "result_summary": "Returned 3 items"}
+2025-12-20 22:26:47 - healthcare_agent - INFO - AGENT RESPONSE: Found 3 patients:
+  1. Ravi Kumar Vajja (MRN: 44882139, DOB: 1989-09-14)
+  2. Ravi Kumar (MRN: 1234-5678-9012-34, DOB: 1990-05-21)
+  3. Ravi Kumar (MRN: PATIENT-001, DOB: 1997-01-27)
+
+Please specify w...
+2025-12-20 22:27:01 - healthcare_agent - INFO - USER REQUEST: 44882139
+2025-12-20 22:27:05 - healthcare_agent - INFO - FUNCTION CALL: {"timestamp": "2025-12-20T22:27:05.872009", "event": "function_call", "function": "get_patient_info", "parameters": {"patient_id": "44882139"}, "status": "initiated"}
+2025-12-20 22:27:07 - healthcare_agent - INFO - FUNCTION RESULT: {"timestamp": "2025-12-20T22:27:07.406381", "event": "function_result", "function": "get_patient_info", "status": "success", "result_summary": "Returned 6 fields"}
+2025-12-20 22:27:07 - healthcare_agent - INFO - AGENT RESPONSE: Patient Information:
+─────────────────────
+Name: Ravi Kumar Vajja
+MRN: 44882139
+Date of Birth: 1989-09-14
+
+Allergies: No known allergies
+Current Medications: None...
+2025-12-20 22:28:20 - healthcare_agent - INFO - USER REQUEST: Schedule a cardiology follow up for patient Ravi Kumar next week for 44882139
+2025-12-20 22:28:24 - healthcare_agent - INFO - FUNCTION CALL: {"timestamp": "2025-12-20T22:28:24.617138", "event": "function_call", "function": "search_patient", "parameters": {"name": "Ravi Kumar"}, "status": "initiated"}
+2025-12-20 22:28:25 - healthcare_agent - INFO - FHIR API: Found 3 patients for name='Ravi Kumar'
+2025-12-20 22:28:25 - healthcare_agent - INFO - FUNCTION RESULT: {"timestamp": "2025-12-20T22:28:25.436044", "event": "function_result", "function": "search_patient", "status": "success", "result_summary": "Returned 3 items"}
+2025-12-20 22:28:25 - healthcare_agent - INFO - AGENT RESPONSE: Found 3 patients:
+  1. Ravi Kumar Vajja (MRN: 44882139, DOB: 1989-09-14)
+  2. Ravi Kumar (MRN: 1234-5678-9012-34, DOB: 1990-05-21)
+  3. Ravi Kumar (MRN: PATIENT-001, DOB: 1997-01-27)
+
+Please specify w...
+2025-12-20 22:28:59 - healthcare_agent - INFO - USER REQUEST: Schedule a cardiology follow up for patient 44882139 next week and check insurance eligibility
+2025-12-20 22:29:04 - healthcare_agent - INFO - FUNCTION CALL: {"timestamp": "2025-12-20T22:29:04.862689", "event": "function_call", "function": "schedule_appointment", "parameters": {"patient_id": "44882139", "specialty": "cardiology", "date_time": "2024-08-02 14:00", "dry_run": true}, "status": "initiated"}
+2025-12-20 22:29:04 - healthcare_agent - INFO - Executing 3-step workflow
+2025-12-20 22:29:04 - healthcare_agent - INFO - [Step 1/3] Search for patient: ...
+2025-12-20 22:29:04 - healthcare_agent - WARNING - VALIDATION ERROR: {"timestamp": "2025-12-20T22:29:04.863667", "event": "validation_error", "function": "search_patient", "error": "Patient name must be a non-empty string"}
+2025-12-20 22:30:49 - healthcare_agent - INFO - USER REQUEST: Schedule a cardiology follow up for patient 44882139 next week and check insurance eligibility
+2025-12-20 22:30:56 - healthcare_agent - INFO - USER REQUEST: Schedule a cardiology follow up for patient 44882139 next week and check insurance eligibility
+2025-12-20 22:31:02 - healthcare_agent - INFO - FUNCTION CALL: {"timestamp": "2025-12-20T22:31:02.416931", "event": "function_call", "function": "schedule_appointment", "parameters": {"patient_id": "44882139", "specialty": "cardiology", "date_time": "2024-08-02 10:00", "dry_run": true}, "status": "initiated"}
+2025-12-20 22:31:02 - healthcare_agent - INFO - Executing 3-step workflow
+2025-12-20 22:31:02 - healthcare_agent - INFO - [Step 1/3] Search for patient: ...
+2025-12-20 22:31:02 - healthcare_agent - WARNING - VALIDATION ERROR: {"timestamp": "2025-12-20T22:31:02.417924", "event": "validation_error", "function": "search_patient", "error": "Patient name must be a non-empty string"}
+2025-12-20 22:31:18 - healthcare_agent - INFO - ================================================================================
+2025-12-20 22:31:18 - healthcare_agent - INFO - SESSION ENDED
+2025-12-20 22:31:18 - healthcare_agent - INFO - ================================================================================
