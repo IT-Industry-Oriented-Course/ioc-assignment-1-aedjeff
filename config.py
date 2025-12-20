@@ -9,7 +9,7 @@ load_dotenv()
 # HuggingFace Settings
 # Using free models - no API key needed for inference API
 HF_MODEL = "meta-llama/Llama-3.1-8B-Instruct"  # Free model on HF
-HF_API_TOKEN = os.getenv("HUGGINGFACE_API_KEY", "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")  # Optional, for higher rate limits
+HF_API_TOKEN = os.getenv("HUGGINGFACE_API_KEY", "")  # Optional, for higher rate limits
 TEMPERATURE = 0.1
 MAX_TOKENS = 1024
 
